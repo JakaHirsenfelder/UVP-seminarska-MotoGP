@@ -25,8 +25,6 @@ def main_funkcija():
 
    vozniki = izlusci_vse_voznike(unikatna_imena)
    print(f"Uspešno prenesenih voznikov: {len(vozniki)}/{len(unikatna_imena)}")
-   # for v in vozniki:
-   #    print(v)
 
    shrani_prvake_v_csv(prvaki)
    shrani_voznike_v_csv(vozniki)

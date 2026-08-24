@@ -22,7 +22,7 @@ def shrani_prvake_v_csv(prvaki):
 
 def shrani_voznike_v_csv(vozniki):
     df = pd.DataFrame(vozniki)
-    df = df.drop_duplicates(subset="ime") # Ceprav ne bi bilo treba  
+    df = df.drop_duplicates(subset="ime") # Ceprav ne bi bilo treba; predlog UI
     df.to_csv(POT_VOZNIKI_CSV, index=False, encoding="utf-8-sig")
     print(f"Shranjenih {len(df)} voznikov v {POT_VOZNIKI_CSV}")
 

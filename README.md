@@ -8,17 +8,17 @@ ter analizira, kako se je prvenstvo spreminjalo skozi čas.
 ## Elementi seminarske naloge
 
 - `zajem_wiki.py` - Zbere vse spletne strani in jih shrani lokalno v mapo podatki
-- `obdelava.py` - Obdela podatke in pomembne vzame iz html datotek
-- `naredi_csv.py` - Iz podatkov ustvari 2 csv datoteki in jih lokalno shrani
-- `main.py` - Poveže vse skupaj, kot nek glavni(main) program
+- `obdelava.py` - Obdela podatke in pomembne vzame iz datotek HTML
+- `naredi_csv.py` - Iz podatkov ustvari 2 CSV datoteki in jih lokalno shrani
+- `main.py` - Poveže vse skupaj, kot nekakšen glavni(main) program
 - `analiza.ipynb` - Predstavi podatke v Jupytru za pregledno analizo
-- `podatki` - To je mapa s shranjenimi html stranmi in csv datotekami
-- `uporaba_ui.md` - Zapis uporabe ui med pisanjem seminarske naloge
+- `podatki` - To je mapa s shranjenimi stranmi HTML in CSV datotekami
+- `uporaba_ui.md` - Zapis uporabe UI med pisanjem seminarske naloge
 
 
 
-## Namestitev, zagon in pregled grafov
-# Namestitev pythona in knjižnic
+# Namestitev, zagon in pregled grafov
+## Namestitev Pythona in knjižnic
 
 1. **Ustvarite in aktivirajte virtualno okolje:**
    ```powershell
@@ -26,7 +26,7 @@ ter analizira, kako se je prvenstvo spreminjalo skozi čas.
    .\venv\Scripts\Activate.ps1
    ```
    (na macOS/Linux: `source venv/bin/activate`)
-   To je potrebno kopirati v cmd, do katerega lahko dostopate preko lupe na windovsih.
+   To je potrebno kopirati v cmd, do katerega lahko dostopate preko lupe na Windowsu.
 
 2. **Namestite potrebne knjižnice:**
    ```bash
@@ -35,20 +35,20 @@ ter analizira, kako se je prvenstvo spreminjalo skozi čas.
    Te knjižnice potrebujete za delovanje programa ter da boste lahko na koncu
    pogledali grafe v Jupytru
 
-# Prenos datotek na računalnik
-Na tej spletni strani boste na vrhu videli napis "<> CODE" v zelenem pravokotniu.
+## Prenos datotek na računalnik
+Na tej spletni strani boste na vrhu videli napis "<> CODE" v zelenem pravokotniku.
 Prenesite ZIP in ekstrahirajte datoteke na vaš računalnik.
 
-# Zagon programa
+## Zagon programa
 Celoten program poženete preprosto z ukazom:
 ```python main.py```
 Prilepite ga v cmd konzolo.
 
-Program ne prenaša znova in znova vseh html datotek, te se sproti shranjujejo v mapi
-podatki. Če pa bi želeli znova prenesti vse html datoteke in ponovno ustvariti csv
+Program ne prenaša znova in znova vseh datotek HTML, te se sproti shranjujejo v mapi
+podatki. Če pa bi želeli znova prenesti vse datoteke HTML in ponovno ustvariti CSV
 datoteki pa preprosto izbrišite to mapo ter ponovno poženite `main.py`, mapa se bo sama
 ustvarila, datoteke pa same prenesle.
 
-# Pregled grafou in analize
-Ko program zaključi je možen pregled analize skozi datoteko `analiza.ipynb` tako, da
+## Pregled grafov in analiza
+Ko se program zaključi analizo lahko pregledate v datoteki `analiza.ipynb` tako, da
 jo odprete (najbolje v VS Code) in na vrhu poženete `Run All`.
