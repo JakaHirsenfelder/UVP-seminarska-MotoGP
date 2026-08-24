@@ -153,10 +153,6 @@ def izlusci_voznika(pot_do_datoteke, izvirno_ime):
             za_letnico = ocisceno[ujemanje_leta_v_ocisecenem.end():].strip()
             drzava = za_letnico if za_letnico else None
 
-    # Rezerva: če iz "Born" ni bilo mogoče dobiti kraja, vzemi "Nationality"
-    # (opozorilo: to je pridevnik, npr. "Italian", ne ime države "Italy")
-    ## if not drzava and besedilo_nationality:
-    ##     drzava = besedilo_nationality
 
     if not drzava:
         return None
